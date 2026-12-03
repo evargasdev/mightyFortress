@@ -103,7 +103,7 @@ export const PROJECTS = [
     name: "FORJA / 002",
     title: "Munyaal",
     type: "Experiencia profesional",
-    source: "/src/assets/images/munyaal.jpg",
+    source: "/images/assets/munyaal.jpg",
     detail:
       "Prácticas profesionales en desarrollo de software, colaborando con un equipo en proyectos para clientes.",
     tags: ["React Native", "Expo", "Supabase"],
@@ -112,7 +112,7 @@ export const PROJECTS = [
     name: "FORJA / 003",
     title: "Mujeres y Turismo",
     type: "Plataforma de investigación y diagnóstico",
-    source: "/src/assets/images/observatorio.jpeg",
+    source: "/images/assets/observatorio.jpeg",
     detail:
       "Plataforma desarrollada a partir de la investigación de un grupo académico, con un test para recopilar información y herramientas para que las investigadoras revisen los datos.",
     tags: ["Next.js", "NestJS", "Postgres", "Neon"],
@@ -121,7 +121,7 @@ export const PROJECTS = [
     name: "FORJA / 004",
     title: "Kinetic",
     type: "Desarrollo mobile full-stack",
-    source: "/src/assets/images/kinetic.jpg",
+    source: "/images/assets/kinetic.jpg",
     detail:
       "Aplicación móvil pensada para ayudar a personas nuevas en el mundo del fitness a evaluar su fuerza, encontrar lugares cercanos para entrenar y consultar ejercicios.",
     tags: ["React Native", "Expo", "Supabase"],
