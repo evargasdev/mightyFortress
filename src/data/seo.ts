@@ -20,7 +20,8 @@ export const PAGE_META = {
   home: {
     path: "/",
     title: "Desarrollo de Software a la Medida | El Yunque x Erick Vargas",
-    description: "Desarrollo de software a la medida, aplicaciones web y APIs por Erick Vargas desde Playa del Carmen para negocios en México y proyectos internacionales remotos.",
+    description:
+      "Desarrollo de software a la medida, sitios web y aplicaciones móviles para PYMES. Erick Vargas trabaja desde Playa del Carmen en proyectos de México.",
   },
   privacy: {
     path: "/aviso-de-privacidad",

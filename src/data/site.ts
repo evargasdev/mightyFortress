@@ -19,6 +19,7 @@ export const SITE = {
   email: "erickdanielvargascorona@gmail.com",
   telefono: TELEFONO_PRINCIPAL.jsonLd,
   direccion: "Playa del Carmen, Solidaridad, Quintana Roo, México",
+  resume: "/CV_Erick_Vargas_Corona.pdf",
   whatsapp: `https://wa.me/52${sanitizePhone(phone)}`,
   logo: "/images/logo.png",
   socialImage: "/images/banner.webp",

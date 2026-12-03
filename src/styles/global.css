@@ -2,8 +2,10 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-primary: #9F303A;
+  --color-primary: #9f303a;
+  --color-background: #ebe3db;
   --color-surface: #e8e6e1;
+  --color-surface-2: #c9c5bd;
   --font-display: "Chakra Petch", sans-serif;
   --font-sans: "Chakra Petch", sans-serif;
 }

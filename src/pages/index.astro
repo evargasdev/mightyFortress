@@ -6,6 +6,7 @@ import Services from '../components/home/Services.astro';
 import Stack from '../components/home/Stack.astro';
 import Layout from '../layouts/Layout.astro';
 import { PAGE_META } from "../data/seo";
+import FullTime from '../components/home/FullTime.astro';
 ---
 
 <Layout title={PAGE_META.home.title} description={PAGE_META.home.description}>
@@ -13,5 +14,6 @@ import { PAGE_META } from "../data/seo";
 	<Services />
 	<Stack />
 	<Portfolio />
+	<FullTime />
 	<Contact />
 </Layout>
