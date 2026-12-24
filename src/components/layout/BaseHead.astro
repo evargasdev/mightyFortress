@@ -132,7 +132,8 @@ const structuredDataJson = JSON.stringify(structuredData).replace(
 <meta name="author" content={SITE.founder} />
 <meta name="robots" content={robotsContent} />
 <link rel="canonical" href={canonicalUrl} />
-<meta name="theme-color" content="#9F303A" />
+<meta name="theme-color" content="#9F303A" media="(prefers-color-scheme: light)"/>
+<meta name="theme-color" content="#9F303A" media="(prefers-color-scheme: dark)"/>
 <meta property="og:locale" content="es_MX" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content={SITE.nombre} />

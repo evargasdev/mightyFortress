@@ -64,7 +64,7 @@ export default function ProjectCarousel() {
                         <span className="text-emerald-500">● LIVE</span>
                       </div>
                       <div className="text-center font-black uppercase tracking-widest text-white text-xs">
-                        ARCH // {card.name}
+                        ARCH // 00
                       </div>
                       <div>ENV // PRODUCTION</div>
                     </div>
