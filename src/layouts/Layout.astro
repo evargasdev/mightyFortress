@@ -8,15 +8,21 @@ interface Props {
   title?: string;
   description?: string;
   noindex?: boolean;
+  keywords?: string[];
 }
 
-const { title, description, noindex } = Astro.props;
+const { title, description, noindex, keywords } = Astro.props;
 ---
 
 <!doctype html>
 <html lang="es-MX">
   <head>
-    <BaseHead title={title} description={description} noindex={noindex} />
+    <BaseHead
+      title={title}
+      description={description}
+      noindex={noindex}
+      keywords={keywords}
+    />
   </head>
   <script
     is:inline

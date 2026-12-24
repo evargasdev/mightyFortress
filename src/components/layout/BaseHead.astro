@@ -14,12 +14,14 @@ interface Props {
   title?: string;
   description?: string;
   noindex?: boolean;
+  keywords?: string[];
 }
 
 const {
   title = PAGE_META.home.title,
   description = PAGE_META.home.description,
   noindex = false,
+  keywords,
 } = Astro.props;
 
 const pathname = Astro.url.pathname.replace(/\/+$/, "") || "/";
@@ -33,14 +35,23 @@ const structuredData = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
+      "@type": "ProfessionalService",
       "@id": ORGANIZATION_ID,
       name: SITE.nombre,
+      alternateName: "El Yunque x Erick Vargas",
       description: SITE.description,
       url: `${SITE_URL}/`,
       logo: ORGANIZATION_LOGO,
+      image: OG_IMAGE.url,
       email: SITE.email,
       telephone: SITE.telefono,
+      priceRange: "$$",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Playa del Carmen",
+        addressRegion: "Quintana Roo",
+        addressCountry: "MX",
+      },
       areaServed: SITE.areasServed.map(({ type, name }) => ({
         "@type": type,
         name,
@@ -55,11 +66,25 @@ const structuredData = {
       },
       founder: { "@id": `${SITE_URL}/#founder` },
       knowsAbout: SERVICES.map(({ title }) => title),
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Servicios de Ingeniería de Software",
+        itemListElement: SERVICES.map(({ title, copy }) => ({
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: title,
+            description: description,
+          },
+        })),
+      },
     },
     {
       "@type": "Person",
       "@id": `${SITE_URL}/#founder`,
       name: SITE.founder,
+      jobTitle: "Full-Stack Software Engineer",
+      url: `${SITE_URL}/`,
       worksFor: { "@id": ORGANIZATION_ID },
       sameAs: Object.values(SITE.socialLinks),
     },
@@ -84,6 +109,7 @@ const structuredData = {
     },
   ],
 };
+
 const structuredDataJson = JSON.stringify(structuredData).replace(
   /</g,
   "\\u003c",
@@ -100,6 +126,9 @@ const structuredDataJson = JSON.stringify(structuredData).replace(
 <meta name="generator" content={Astro.generator} />
 <title>{title}</title>
 <meta name="description" content={description} />
+{keywords?.length && (
+  <meta name="keywords" content={keywords.join(", ")} />
+)}
 <meta name="author" content={SITE.founder} />
 <meta name="robots" content={robotsContent} />
 <link rel="canonical" href={canonicalUrl} />

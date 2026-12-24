@@ -19,20 +19,38 @@ export const OG_IMAGE = {
 export const PAGE_META = {
   home: {
     path: "/",
-    title: "Desarrollo de Software a la Medida | El Yunque x Erick Vargas",
+    // 59 caracteres: evita cortes en Google y ataca intención comercial + marca
+    title: "Desarrollo de Software a la Medida | Erick Vargas · El Yunque",
+    // 155 caracteres: integra ERP, web, apps, Playa del Carmen, Riviera Maya y México sin repetir el título
     description:
-      "Desarrollo de software a la medida, sitios web y aplicaciones móviles para PYMES. Erick Vargas trabaja desde Playa del Carmen en proyectos de México.",
+      "Creamos sistemas ERP, sitios web y aplicaciones móviles para PYMES. Ingeniero Full-Stack en Playa del Carmen y Riviera Maya con atención remota en México.",
+    keywords: [
+      "desarrollo de software a la medida",
+      "desarrollo web Playa del Carmen",
+      "ingeniero de software Playa del Carmen",
+      "desarrollo web Riviera Maya",
+      "desarrollador full stack México",
+      "desarrollo de aplicaciones móviles",
+      "software empresarial ERP a la medida",
+      "sitios web para PYMES",
+      "refactorización de software",
+      "automatización de procesos",
+      "Erick Daniel Vargas Corona",
+      "Erick Vargas",
+      "El Yunque",
+    ],
   },
   privacy: {
     path: "/aviso-de-privacidad",
     title: "Aviso de Privacidad | El Yunque x Erick Vargas",
     description:
-      "Aviso de privacidad de El Yunque x Erick Vargas: información sobre el tratamiento y la protección de datos personales.",
+      "Consulta cómo El Yunque x Erick Vargas recopila, protege y trata tus datos personales conforme a la legislación aplicable en México.",
+    noindex: true,
   },
   terms: {
     path: "/terminos-y-condiciones",
     title: "Términos y Condiciones | El Yunque x Erick Vargas",
-    description:
-      `Términos de uso de ${domain} y condiciones generales para solicitar servicios profesionales de desarrollo de software.`,
+    description: `Conoce los términos de uso de ${domain} y las condiciones generales para contratar servicios de desarrollo de software a la medida.`,
+    noindex: true,
   },
 } as const;

@@ -1,19 +1,23 @@
 ---
-import Contact from '../components/home/Contact.astro';
-import Hero from '../components/home/Hero.astro';
-import Portfolio from '../components/home/Portfolio.astro';
-import Services from '../components/home/Services.astro';
-import Stack from '../components/home/Stack.astro';
-import Layout from '../layouts/Layout.astro';
+import Contact from "../components/home/Contact.astro";
+import Hero from "../components/home/Hero.astro";
+import Portfolio from "../components/home/Portfolio.astro";
+import Services from "../components/home/Services.astro";
+import Stack from "../components/home/Stack.astro";
+import Layout from "../layouts/Layout.astro";
 import { PAGE_META } from "../data/seo";
-import FullTime from '../components/home/FullTime.astro';
+import FullTime from "../components/home/FullTime.astro";
 ---
 
-<Layout title={PAGE_META.home.title} description={PAGE_META.home.description}>
-	<Hero />
-	<Services />
-	<Stack />
-	<Portfolio />
-	<FullTime />
-	<Contact />
+<Layout
+  title={PAGE_META.home.title}
+  description={PAGE_META.home.description}
+  keywords={[...PAGE_META.home.keywords]}
+>
+  <Hero />
+  <Services />
+  <Stack />
+  <Portfolio />
+  <FullTime />
+  <Contact />
 </Layout>
